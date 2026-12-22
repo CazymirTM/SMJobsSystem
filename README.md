@@ -4,7 +4,7 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). Pick a job, level it from
 1 to 50, and unlock new perks as you go. It's co-op friendly.
 
-> Requires **SMLoader 1.1.0+** · Scrap Mechanic **1.0.7a** (Steam, Windows x64) ·
+> Requires **SMLoader 1.1.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival only · **every player in the world needs it**
 
 ## How it works
