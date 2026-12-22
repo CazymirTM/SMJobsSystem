@@ -34,7 +34,7 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
 | 25 | **Crushing Blow**: 10% chance to deal triple damage |
 | 40 | **Motherlode**: a second bonus drop roll |
 
-### 🛠 Engineer — *collect finished items from a Craftbot or Workbench*
+### 🛠 Engineer — *collect finished items from a Craftbot, Workbench, Cookbot or sawtable*
 | Level | Perk |
 |---|---|
 | 1 | +1% chance per level to receive crafted items twice (up to 50%) |
@@ -44,7 +44,7 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
 | 30 | **Master Crafter**: +15% double-craft chance |
 | 40 | Huge crate: 10 kits, 200 metal + 100 wood blocks |
 
-### 🌱 Farmer — *harvest ripe crops*
+### 🌱 Farmer — *harvest ripe crops, in the ground or in growbeds*
 | Level | Perk |
 |---|---|
 | 1 | +2% chance per level for a double harvest (up to 100%) |
@@ -83,7 +83,7 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
 
 1. Install [SMLoader](https://github.com/CazymirTM/SMLoader/releases) 1.1.0 or
    newer. Every player in your world needs it.
-2. Download `SMJobsSystem-v1.1.zip` from **Releases**.
+2. Download `SMJobsSystem-v1.1.1.zip` from **Releases**.
 3. Copy its `SMLoader` folder into your game folder and let it merge.
 4. Load a Survival world, press **J** and pick a job.
 

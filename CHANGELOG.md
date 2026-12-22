@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.1
+
+- **Engineer fixed:** XP and double crafts now work at every station: Craftbot
+  (all levels), Portable Craftbot, Workbench, Cookbot and dispensers. Before,
+  only the sawtable counted.
+- Engineer: a collect that fails because your inventory is full no longer
+  gives XP.
+- **Merchant fixed:** buying in the Hideout trader's shop now gives XP and the
+  bonus items. Before, only delivery rewards counted.
+- **Farmer fixed:** crops in growbeds now give XP, double harvests and seeds,
+  and Green Thumb reaches them too.
+- Saved jobs and XP carry over. Job logic runs on the host, so in co-op the host
+  needs the update. 1.1 and 1.1.1 should work together, but 1.1.1 hasn't been
+  tested in co-op yet, so updating everyone is safest.
+
 ## 1.1
 
 - Multiplayer now runs on SMLoader's built-in **SMNetworking**: the co-op
