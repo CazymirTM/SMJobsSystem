@@ -1,6 +1,6 @@
 # SMJobsSystem
 
-Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
+Jobs, XP levels, perks and skill trees for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). Pick a job, level it from
 1 to 50, and unlock new perks as you go. It's co-op friendly.
 
@@ -22,6 +22,19 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
   It uses SMLoader's built-in SMNetworking.
 - **Saved in the world.** Each player's job and XP live in the world's save
   file, next to their inventory, so progress is per world.
+
+## Skill trees
+
+- **Every job has its own tree** with three branches: 90 skills in total, from
+  small bonuses to abilities and capstones.
+- **1 skill point every 2 levels**, up to 25. A whole tree costs 38 to 40, so you
+  choose. Points are separate for each job.
+- **Abilities** are on **T, G and B**, one per branch. Change the keys in
+  *Settings*. Cooldowns show under the XP bar.
+- **Reset** a tree whenever you like. The host can set a price in component kits.
+- Only the skills of your current job are active. The others stay saved.
+
+The menu shows every skill with its numbers.
 
 ## Jobs
 
@@ -83,11 +96,12 @@ Jobs, XP levels and perks for **Scrap Mechanic Survival**, built on
 
 1. Install [SMLoader](https://github.com/CazymirTM/SMLoader/releases) 1.1.0 or
    newer. Every player in your world needs it.
-2. Download `SMJobsSystem-v1.1.1.zip` from **Releases**.
+2. Download `SMJobsSystem-v2.0.0.zip` from **Releases**.
 3. Copy its `SMLoader` folder into your game folder and let it merge.
 4. Load a Survival world, press **J** and pick a job.
 
-**Uninstall:** delete `SMLoader\mods\SMJobsSystem.dll` and the
+**Uninstall:** if you learned the Warrior skill *Vitality*, reset it first, because
+the extra health is part of your save. Then delete `SMLoader\mods\SMJobsSystem.dll` and the
 `SMLoader\SMJobsSystem` folder. Job progress stays in your world saves, unused,
 and comes back if you reinstall.
 
@@ -102,7 +116,7 @@ and comes back if you reinstall.
 ## Bugs and suggestions
 
 Open an [issue](https://github.com/CazymirTM/SMJobsSystem/issues). Please
-include your `SMLoader\SMLoader.log`.
+include your `SMLoader\loader.log`.
 
 ## License
 

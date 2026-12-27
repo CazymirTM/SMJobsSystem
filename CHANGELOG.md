@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.0.0
+
+- **Skill trees.** Every job has its own tree with three branches: 90 skills in
+  total, with passive ranks, 18 abilities you trigger yourself and 18 capstones.
+- **Skill points:** 1 point every 2 job levels, 25 at level 50, separate for each
+  job. Jobs you already levelled get their points right away.
+- **Skill Tree tab** in the jobs menu: click a skill to see what it does, the next
+  rank, what it needs and why you can't learn it yet.
+- **Abilities** on T, G and B (one per branch, change them in Settings), with their
+  cooldown shown under the XP bar.
+- **Reset:** take back all points of a job at any time. The host can set a price
+  in component kits.
+- Esc now only closes the jobs menu. Before, it could open the pause menu too.
+- The menu can be used with the keyboard alone.
+- Jobs, levels, XP and perks work as before, and your progress carries over.
+- **Co-op: every player needs 2.0.0.** With mixed versions, jobs pause and the
+  menu names who has to update. 2.0.0 was tested in single player and with a
+  simulated second player, not yet with two real players.
+
 ## 1.1.1
 
 - **Engineer fixed:** XP and double crafts now work at every station: Craftbot

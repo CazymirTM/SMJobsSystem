@@ -1,5 +1,5 @@
-SMJobsSystem - jobs, XP levels and perks for Scrap Mechanic Survival
-=====================================================================
+SMJobsSystem - jobs, XP levels, perks and skill trees for Scrap Mechanic Survival
+=================================================================================
 
 Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
 
@@ -21,13 +21,17 @@ USE
 ---
 - J opens the jobs menu (you can change the key in Settings).
 - Your XP bar is under the compass.
+- Skill Tree tab: 1 skill point every 2 job levels. Abilities are on T, G and B
+  (you can change the keys in Settings).
 - The world's host can raise the XP multiplier (1x - 10x) in the Host tab.
-- If someone in the world doesn't have SMJobsSystem, jobs pause for everyone
-  until they install it or leave.
+- If someone in the world doesn't have SMJobsSystem, or has another version,
+  jobs pause for everyone until they install it or leave.
 - Progress is saved in the world's save file (per world).
 
 UNINSTALL
 ---------
+If you learned the Warrior skill Vitality, reset your Warrior skills first: the
+extra health is part of your save. Then:
 Delete  SMLoader\mods\SMJobsSystem.dll  (and the  SMLoader\SMJobsSystem  folder).
 Job progress stays in your world saves, unused, and comes back if you
 reinstall.
